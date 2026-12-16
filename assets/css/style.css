@@ -113,11 +113,15 @@ a:hover { color: var(--red-text); }
 /* ===== About ===== */
 .watermark {
   position: absolute; left: 0; right: 0; top: 50%; height: 220px; margin-top: -110px; z-index: 0; overflow: hidden;
-  font-family: var(--display); font-size: 220px; line-height: 1; font-weight: 700; color: #fff; opacity: .85;
+  font-family: var(--display); font-size: 220px; line-height: 1; font-weight: 700; color: #E2E2EA;
   white-space: nowrap; pointer-events: none; user-select: none;
 }
 .watermark-track { position: absolute; left: 0; top: 0; margin: 0; transform: translate3d(100vw, 0, 0); will-change: transform; }
-#about .wrap { position: relative; z-index: 1; }
+.watermark.on-dark { color: #1C1617; opacity: 1; }
+/* 背景の文字より上に本文を重ねる */
+.watermark ~ .wrap, .watermark ~ .marquee { position: relative; z-index: 1; }
+.photos, .site-footer, .works-body { position: relative; }
+.site-footer, .works-body { overflow: hidden; }
 .about-grid { margin-top: 64px; display: flex; flex-wrap: wrap; gap: 56px; position: relative; }
 .about-side { flex: 1 1 260px; }
 .about-main { flex: 999 1 560px; min-width: 0; }
