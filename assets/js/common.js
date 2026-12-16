@@ -81,6 +81,7 @@
      data-speed-x="0.1"    … 横方向
      data-rotate="0.05"    … スクロール量に応じて回転
      data-marquee="0.4"    … スクロールで横に流れる帯（正：右→左／負：左→右）
+     data-traverse         … 画面に入ってから出るまでの間に、画面の右端から左端へ1回だけ横切る
      data-reveal           … 画面に入ったらふわっと表示 */
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var items = [];
@@ -94,7 +95,7 @@
 
   function collect() {
     items = [];
-    document.querySelectorAll('[data-speed],[data-speed-x],[data-rotate],[data-marquee]').forEach(function (el) {
+    document.querySelectorAll('[data-speed],[data-speed-x],[data-rotate],[data-marquee],[data-traverse]').forEach(function (el) {
       items.push({
         el: el,
         top: absTop(el), hgt: el.offsetHeight,
@@ -102,6 +103,7 @@
         sx: parseFloat(el.getAttribute('data-speed-x')) || 0,
         rot: parseFloat(el.getAttribute('data-rotate')) || 0,
         mq: parseFloat(el.getAttribute('data-marquee')) || 0,
+        tr: el.hasAttribute('data-traverse'),
         base: el.getAttribute('data-base') || ''
       });
     });
@@ -115,7 +117,13 @@
       var d = (it.top + it.hgt / 2) - (sc + vh / 2); // 画面中央からの距離
       if (Math.abs(d) > vh * 1.6) continue;          // 画面から遠いものは計算しない
       var t = it.base;
-      if (it.mq) {
+      if (it.tr) {
+        // 要素の上端が画面下に入った時 p=0（右端の外）→ 下端が画面上から出た時 p=1（左端の外）
+        var p = (sc + vh - it.top) / (vh + it.hgt);
+        p = Math.max(0, Math.min(1, p));
+        var vw = it.el.parentElement.clientWidth, w = it.el.offsetWidth;
+        t += ' translate3d(' + (vw - p * (vw + w)).toFixed(1) + 'px,0,0)';
+      } else if (it.mq) {
         var half = it.el.scrollWidth / 2;
         // 正の値：スクロールすると右から左へ流れる／負の値：左から右へ
         var x = -(((sc - it.top) * it.mq) % half);
