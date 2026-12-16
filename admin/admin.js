@@ -324,12 +324,6 @@
           make: function () { return { name: '', shop: '', area: '', price: '', point: '', image: '' }; }
         })];
     } },
-    { id: 'qa', label: 'Q&A', render: function (d) {
-      return [h('h2', { text: 'Q&A' }), h('p', { class: 'lead', text: '' }),
-        listEditor(d.qa, [{ k: 'q', label: '質問', full: true }, { k: 'a', label: '回答', type: 'textarea' }], {
-          title: function (it) { return 'Q. ' + (it.q || ''); }, addLabel: '質問を追加', make: function () { return { q: '', a: '' }; }
-        })];
-    } },
     { id: 'sns', label: 'SNS', render: function (d) {
       return [h('h2', { text: 'SNS' }), h('p', { class: 'lead', text: 'フッターのボタンです。URL は https:// から入れてください。' }),
         listEditor(d.sns, [{ k: 'label', label: 'ボタンの文字' }, { k: 'url', label: 'URL', type: 'url', placeholder: 'https://' }], {
@@ -352,7 +346,7 @@
 
   function ensureShape(d) {
     d.site = d.site || {}; d.profile = d.profile || {}; d.profile.items = d.profile.items || [];
-    ['categories', 'works', 'photos', 'sweets', 'qa', 'sns'].forEach(function (k) { d[k] = d[k] || []; });
+    ['categories', 'works', 'photos', 'sweets', 'sns'].forEach(function (k) { d[k] = d[k] || []; });
   }
 
   function start() {

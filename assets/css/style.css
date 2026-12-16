@@ -182,17 +182,6 @@ a:hover { color: var(--red-text); }
 .sweet-shop { margin: 4px 0 0; font-size: 13px; color: var(--ink-2); }
 .sweet-point { margin: 14px 0 0; font-size: 14px; white-space: pre-line; }
 
-/* ===== Q&A ===== */
-.qa-grid { display: flex; flex-wrap: wrap; gap: 56px; }
-.qa-grid > div:first-child { flex: 1 1 300px; }
-.qa-list { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
-.qa-item { background: #fff; border-radius: 24px; padding: 24px 32px; }
-.qa-item p { margin: 0; }
-.qa-q { font-weight: 700; font-size: 16px; }
-.qa-a { margin-top: 8px !important; font-size: 14px; white-space: pre-line; }
-.qa-mark { font-family: var(--display); margin-right: 12px; font-weight: 700; }
-.qa-q .qa-mark { color: var(--red-text); }
-
 /* ===== Footer ===== */
 .site-footer { padding: 60px 0 40px; }
 .follow { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 48px; }

@@ -70,14 +70,6 @@
       ]));
     });
 
-    // Q&A
-    var ql = document.getElementById('qaList');
-    (c.qa || []).forEach(function (q) {
-      ql.appendChild(h('div', { class: 'qa-item', 'data-reveal': true }, [
-        h('p', { class: 'qa-q' }, [h('span', { class: 'qa-mark', text: 'Q.' }), q.q]),
-        h('p', { class: 'qa-a' }, [h('span', { class: 'qa-mark', text: 'A.' }), q.a])
-      ]));
-    });
   }
 
   S.loadContent()
