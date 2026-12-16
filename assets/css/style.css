@@ -112,10 +112,13 @@ a:hover { color: var(--red-text); }
 
 /* ===== About ===== */
 .watermark {
-  position: absolute; left: -24px; top: 60px; margin: 0; writing-mode: vertical-rl;
-  font-family: var(--display); font-size: 200px; line-height: 1; font-weight: 700; color: #fff; opacity: .85;
-  pointer-events: none; user-select: none;
+  position: absolute; left: 0; right: 0; top: 50%; margin: -110px 0 0; z-index: 0; overflow: hidden;
+  font-family: var(--display); font-size: 220px; line-height: 1; font-weight: 700; color: #fff; opacity: .85;
+  white-space: nowrap; pointer-events: none; user-select: none;
 }
+.watermark-track { display: flex; width: max-content; will-change: transform; }
+.watermark-track span { padding-right: 120px; }
+#about .wrap { position: relative; z-index: 1; }
 .about-grid { margin-top: 64px; display: flex; flex-wrap: wrap; gap: 56px; position: relative; }
 .about-side { flex: 1 1 260px; }
 .about-main { flex: 999 1 560px; min-width: 0; }
@@ -155,7 +158,8 @@ a:hover { color: var(--red-text); }
 /* ===== Photos ===== */
 .photos { background: var(--dark); color: #fff; padding: 72px 0 140px; overflow: hidden; }
 .marquee { white-space: nowrap; overflow: hidden; }
-.marquee-track { display: flex; width: max-content; gap: 48px; align-items: center; font-family: var(--display); font-weight: 700; font-size: clamp(72px, 10vw, 136px); line-height: 1; will-change: transform; }
+.marquee-track { display: flex; width: max-content; align-items: center; font-family: var(--display); font-weight: 700; font-size: clamp(72px, 10vw, 136px); line-height: 1; will-change: transform; }
+.marquee-track > * { margin-right: 48px; }
 .marquee-track .bubble { margin: 0; color: #000; font-family: var(--body); font-size: 18px; padding: 16px 28px; }
 .photo-grid { margin-top: 72px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 220px; gap: 20px; }
 .photo-grid .pic { background: var(--dark-card); color: #B2B2B2; border-radius: 28px; position: relative; }
@@ -256,7 +260,8 @@ a:hover { color: var(--red-text); }
   .hero-ring { width: 70vw; right: -16vw; }
   .hero-photo { width: 40vw; right: 2vw; top: 90px; }
   .hero-text { padding-top: 70vw; }
-  .watermark { font-size: 120px; }
+  .watermark { font-size: 120px; margin-top: -60px; }
+  .watermark-track span { padding-right: 64px; }
   .prof { grid-template-columns: 1fr; }
   .prof div:nth-last-child(2) { border-bottom: 1px solid var(--line); }
   .work-btn { grid-template-columns: 48px minmax(0, 1fr) 44px; }

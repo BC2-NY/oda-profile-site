@@ -80,7 +80,7 @@
      data-speed="0.2"      … 画面中央からの距離に応じて縦にずれる（パララックス）
      data-speed-x="0.1"    … 横方向
      data-rotate="0.05"    … スクロール量に応じて回転
-     data-marquee="0.4"    … スクロールで横に流れる帯
+     data-marquee="0.4"    … スクロールで横に流れる帯（正：右→左／負：左→右）
      data-reveal           … 画面に入ったらふわっと表示 */
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var items = [];
@@ -117,7 +117,8 @@
       var t = it.base;
       if (it.mq) {
         var half = it.el.scrollWidth / 2;
-        var x = ((sc - it.top) * it.mq) % half;
+        // 正の値：スクロールすると右から左へ流れる／負の値：左から右へ
+        var x = -(((sc - it.top) * it.mq) % half);
         if (x > 0) x -= half;
         t += ' translate3d(' + x.toFixed(1) + 'px,0,0)';
       } else {
