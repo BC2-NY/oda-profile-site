@@ -3,36 +3,36 @@
     "name": "織田信義",
     "catch": "バナナのナス、バナナス",
     "catchEn": "Sharing the things I love — stories, photos and sweets.",
-    "intro": "はじめまして、[お名前]です。好きな作品、撮った写真、とっておきのスイーツをここにまとめています。",
-    "heroImage": ""
+    "intro": "はじめまして、織田信義の自己紹介サイトです。好きな作品、撮った写真、好きなスイーツをここにまとめています。",
+    "heroImage": "assets/uploads/20261216080203-kyr1p.jpg"
   },
   "profile": {
-    "headline": "[キャッチコピー：\nあなたを一言で表すと？]",
-    "body": "[自己紹介文：お仕事・住んでいる地域・最近ハマっていることなどを2〜3文で]",
+    "headline": "個人情報はこちら",
+    "body": "身長173cm,体重54kg(2026/12/16現在),右利きで長髪",
     "items": [
       {
         "label": "NAME",
-        "value": "[お名前 / ニックネーム]"
+        "value": "織田信義 "
       },
       {
         "label": "BIRTHDAY",
-        "value": "[誕生日]"
+        "value": "03/09"
       },
       {
         "label": "FROM",
-        "value": "[出身地]"
+        "value": "大阪府高槻市"
       },
       {
         "label": "JOB",
-        "value": "[お仕事・学校]"
+        "value": "関西大学:総合情報学部"
       },
       {
         "label": "HOBBY",
-        "value": "[趣味]"
+        "value": "小説"
       },
       {
         "label": "LIKE",
-        "value": "[好きなもの]"
+        "value": "烏龍茶/紅茶"
       }
     ]
   },
@@ -42,7 +42,7 @@
       "label": "小説",
       "en": "NOVEL",
       "description": "何度も読み返している物語。",
-      "image": ""
+      "image": "assets/uploads/20261216081034-0e0sf.jpg"
     },
     {
       "id": "movie",
@@ -70,11 +70,11 @@
     {
       "id": "w-novel-1",
       "category": "novel",
-      "title": "[小説のタイトル]",
-      "creator": "[著者]",
-      "year": "[発表年]",
-      "review": "[ここに感想が入ります。管理画面から書き換えてください。]",
-      "image": ""
+      "title": "ハーモニー",
+      "creator": "伊藤計劃",
+      "year": "2008",
+      "review": "個体の身体的/精神的な多様性が薄らぎ、公共的な正しさに溢れ、プライヴェートが殆ど失われてしまったディストピアでの物語。\n現実の個人主義社会とは乖離した一見異様に見えるこの社会こそ、現在のインターネットワーキングにより個人が希釈され、巨川に洋々と浮かんでいる私たちの行く着く果てではないのかと思わせてくれる作品。\n私が13の時に読み、ミァハに趣向を歪められました。",
+      "image": "assets/uploads/20261216082014-2cxu7.jpg"
     },
     {
       "id": "w-novel-2",
@@ -111,6 +111,15 @@
       "year": "[発表年]",
       "review": "[ここに感想が入ります。]",
       "image": ""
+    },
+    {
+      "id": "w-mxpv1vemolhz",
+      "category": "novel",
+      "title": "",
+      "creator": "",
+      "year": "",
+      "review": "",
+      "image": ""
     }
   ],
   "photos": [
@@ -145,12 +154,12 @@
   ],
   "sweets": [
     {
-      "name": "[スイーツ名]",
+      "name": "犬",
       "shop": "[お店の名前]",
       "area": "[エリア]",
       "price": "[価格]",
       "point": "[おすすめポイント：味・食感・一緒に頼みたいもの]",
-      "image": ""
+      "image": "assets/uploads/20261216082105-vdarh.jpg"
     },
     {
       "name": "[スイーツ名]",
@@ -172,7 +181,7 @@
   "sns": [
     {
       "label": "INSTAGRAM",
-      "url": ""
+      "url": "https://www.instagram.com/skating_sugar0309/"
     },
     {
       "label": "X",
