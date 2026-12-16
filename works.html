@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好きな作品</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="./" class="logo"><span class="logo-mark" aria-hidden="true">Y</span><span data-site-name>[YOUR NAME]</span></a>
+  <nav class="nav" aria-label="メイン">
+    <a href="./#about">自己紹介</a>
+    <a href="./#favorites" aria-current="page">好きな作品</a>
+    <a href="./#photos">私の写真</a>
+    <a href="./#sweets">スイーツ</a>
+    <a href="./#qa">Q&amp;A</a>
+    <a href="./#follow" class="nav-sns">SNS</a>
+  </nav>
+</header>
+
+<main>
+  <section class="works-hero" style="position: relative">
+    <span class="obj obj-sq" aria-hidden="true" style="right: 10%; top: 80px" data-speed="0.3" data-rotate="0.2"></span>
+    <span class="obj obj-ring" aria-hidden="true" style="right: 22%; top: 260px" data-speed="-0.2"></span>
+    <div class="wrap">
+      <p class="crumb"><a href="./">TOP</a> ／ <a href="./#favorites">好きな作品</a> ／ <span id="crumbCat"></span></p>
+      <div class="sec-head">
+        <h1 class="sec-title" id="catEn">WORKS</h1>
+        <span class="bubble" id="catLabel" data-speed="-0.12" data-rotate="0.006">好きな作品</span>
+      </div>
+      <p class="works-desc" id="catDesc"></p>
+      <nav class="cat-tabs" id="catTabs" aria-label="ジャンル"></nav>
+    </div>
+  </section>
+  <section class="wrap">
+    <ol class="work-list" id="workList"></ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <a class="btn" href="./#favorites">ジャンル一覧へ戻る<span class="btn-dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+    <div class="foot-bottom">
+      <p class="foot-name" data-site-name>[YOUR NAME]</p>
+      <p class="foot-copy">© <span data-year></span> <span data-site-name>[YOUR NAME]</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/works.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>管理画面</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="bar">
+  <p class="brand">ADMIN <span>サイト管理</span></p>
+  <div class="bar-right">
+    <span class="status" id="status" role="status" aria-live="polite"></span>
+    <a class="link" href="../" target="_blank" rel="noopener">サイトを見る</a>
+    <button class="btn ghost" type="button" id="exportBtn">JSONを書き出す</button>
+    <button class="btn" type="button" id="saveBtn" disabled>保存して公開</button>
+  </div>
+</header>
+
+<!-- 接続設定 -->
+<section class="login" id="login" hidden>
+  <h1>GitHub に接続</h1>
+  <p>このサイトの内容は GitHub リポジトリの <code>data/content.json</code> に保存されます。保存すると GitHub Pages が自動で更新されます（反映まで1〜2分）。</p>
+  <form id="loginForm">
+    <label>リポジトリ（owner/name）<input name="repo" required placeholder="your-name/profile-site" autocomplete="off"></label>
+    <label>ブランチ<input name="branch" required value="main" autocomplete="off"></label>
+    <label>アクセストークン（Fine-grained token）<input name="token" type="password" required autocomplete="off"></label>
+    <p class="hint">トークンは、このリポジトリだけに「Contents: Read and write」を許可したものを使ってください。トークンはこのブラウザにだけ保存されます。作り方は README を参照。</p>
+    <button class="btn" type="submit">接続する</button>
+  </form>
+</section>
+
+<div class="layout" id="app" hidden>
+  <nav class="side" aria-label="編集する項目" id="tabs"></nav>
+  <main class="main" id="panel"></main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

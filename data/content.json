@@ -1,0 +1,57 @@
+{
+  "site": {
+    "name": "[YOUR NAME]",
+    "catch": "“好き”で、つながりたい。",
+    "catchEn": "Sharing the things I love — stories, photos and sweets.",
+    "intro": "はじめまして、[お名前]です。好きな作品、撮った写真、とっておきのスイーツをここにまとめています。",
+    "heroImage": ""
+  },
+  "profile": {
+    "headline": "[キャッチコピー：\nあなたを一言で表すと？]",
+    "body": "[自己紹介文：お仕事・住んでいる地域・最近ハマっていることなどを2〜3文で]",
+    "items": [
+      { "label": "NAME", "value": "[お名前 / ニックネーム]" },
+      { "label": "BIRTHDAY", "value": "[誕生日]" },
+      { "label": "FROM", "value": "[出身地]" },
+      { "label": "JOB", "value": "[お仕事・学校]" },
+      { "label": "HOBBY", "value": "[趣味]" },
+      { "label": "LIKE", "value": "[好きなもの]" }
+    ]
+  },
+  "categories": [
+    { "id": "novel", "label": "小説", "en": "NOVEL", "description": "何度も読み返している物語。", "image": "" },
+    { "id": "movie", "label": "映画", "en": "MOVIE", "description": "心に残っている映画。", "image": "" },
+    { "id": "manga", "label": "漫画", "en": "MANGA", "description": "ずっと追いかけている漫画。", "image": "" },
+    { "id": "paper", "label": "論文", "en": "PAPER", "description": "考え方を変えてくれた論文。", "image": "" }
+  ],
+  "works": [
+    { "id": "w-novel-1", "category": "novel", "title": "[小説のタイトル]", "creator": "[著者]", "year": "[発表年]", "review": "[ここに感想が入ります。管理画面から書き換えてください。]", "image": "" },
+    { "id": "w-novel-2", "category": "novel", "title": "[小説のタイトル]", "creator": "[著者]", "year": "[発表年]", "review": "[ここに感想が入ります。]", "image": "" },
+    { "id": "w-movie-1", "category": "movie", "title": "[映画のタイトル]", "creator": "[監督]", "year": "[公開年]", "review": "[ここに感想が入ります。]", "image": "" },
+    { "id": "w-manga-1", "category": "manga", "title": "[漫画のタイトル]", "creator": "[作者]", "year": "[連載開始年]", "review": "[ここに感想が入ります。]", "image": "" },
+    { "id": "w-paper-1", "category": "paper", "title": "[論文のタイトル]", "creator": "[著者]", "year": "[発表年]", "review": "[ここに感想が入ります。]", "image": "" }
+  ],
+  "photos": [
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" },
+    { "image": "", "caption": "" }
+  ],
+  "sweets": [
+    { "name": "[スイーツ名]", "shop": "[お店の名前]", "area": "[エリア]", "price": "[価格]", "point": "[おすすめポイント：味・食感・一緒に頼みたいもの]", "image": "" },
+    { "name": "[スイーツ名]", "shop": "[お店の名前]", "area": "[エリア]", "price": "[価格]", "point": "[おすすめポイント]", "image": "" },
+    { "name": "[スイーツ名]", "shop": "[お店の名前]", "area": "[エリア]", "price": "[価格]", "point": "[おすすめポイント]", "image": "" }
+  ],
+  "qa": [
+    { "q": "休日は何をしていますか？", "a": "[回答]" },
+    { "q": "最近いちばん嬉しかったことは？", "a": "[回答]" },
+    { "q": "これから挑戦したいことは？", "a": "[回答]" }
+  ],
+  "sns": [
+    { "label": "INSTAGRAM", "url": "" },
+    { "label": "X", "url": "" }
+  ]
+}

@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自己紹介</title>
+<meta name="description" content="好きな作品、写真、おすすめスイーツをまとめた自己紹介サイトです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=DotGothic16&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="./" class="logo"><span class="logo-mark" aria-hidden="true">Y</span><span data-site-name>[YOUR NAME]</span></a>
+  <nav class="nav" aria-label="メイン">
+    <a href="#about">自己紹介</a>
+    <a href="#favorites">好きな作品</a>
+    <a href="#photos">私の写真</a>
+    <a href="#sweets">スイーツ</a>
+    <a href="#qa">Q&amp;A</a>
+    <a href="#follow" class="nav-sns">SNS</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-ring" aria-hidden="true" data-speed="0.12" data-rotate="0.04"></div>
+    <div class="hero-photo pic" id="heroPhoto" data-speed="-0.08"><span>メイン写真</span></div>
+    <span class="obj obj-sq" aria-hidden="true" style="left: 46%; top: 90px" data-speed="0.35" data-rotate="0.2"></span>
+    <span class="obj obj-sq s" aria-hidden="true" style="right: 8%; top: 640px" data-speed="-0.3" data-rotate="-0.25"></span>
+    <span class="obj obj-dot" aria-hidden="true" style="left: 38%; top: 600px" data-speed="0.25"></span>
+    <div class="hero-text">
+      <p class="hero-hello" aria-hidden="true">HELLO!</p>
+      <h1 id="heroCatch" data-speed="-0.04">“好き”で、つながりたい。</h1>
+      <p class="hero-en" id="heroEn" data-speed="-0.08">Sharing the things I love — stories, photos and sweets.</p>
+      <p class="hero-intro" id="heroIntro" data-speed="-0.04"></p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <p class="watermark" aria-hidden="true" data-speed="0.3">PROFILE</p>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">ABOUT</h2>
+        <span class="bubble" data-speed="-0.12" data-rotate="0.006">自己紹介</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-side" data-speed="-0.1">
+          <p class="label-sm">わたしについて</p>
+          <p class="label-en">( about me )</p>
+        </div>
+        <div class="about-main" data-reveal>
+          <p class="about-headline" id="aboutHeadline"></p>
+          <p class="about-body" id="aboutBody"></p>
+          <dl class="prof" id="profile"></dl>
+          <a class="btn" href="#favorites">好きな作品を見る<span class="btn-dot" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAVORITES -->
+  <section class="sec" id="favorites" style="padding-top: 40px">
+    <span class="obj obj-ring" aria-hidden="true" style="right: 6%; top: 60px" data-speed="0.3"></span>
+    <div class="wrap">
+      <div class="fav-head">
+        <div class="sec-head">
+          <h2 class="sec-title">FAVORITES</h2>
+          <span class="bubble" data-speed="-0.12" data-rotate="-0.006">好きな作品</span>
+        </div>
+        <p class="fav-lead" data-speed="-0.06">ジャンルを選ぶと、作品の一覧と感想が見られます。</p>
+      </div>
+      <div class="cat-grid" id="categories"></div>
+    </div>
+  </section>
+
+  <!-- PHOTOS -->
+  <section class="photos" id="photos">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" data-marquee="0.5">
+        <span>PHOTOS</span><span class="bubble">私の写真</span><span>PHOTOS</span><span class="bubble">私の写真</span>
+        <span>PHOTOS</span><span class="bubble">私の写真</span><span>PHOTOS</span><span class="bubble">私の写真</span>
+      </div>
+    </div>
+    <h2 class="sr-only">私の写真</h2>
+    <div class="wrap">
+      <div class="photo-grid" id="photoGrid"></div>
+    </div>
+  </section>
+
+  <!-- SWEETS -->
+  <section class="sec" id="sweets">
+    <span class="obj obj-sq" aria-hidden="true" style="right: 12%; top: 160px" data-speed="0.4" data-rotate="0.15"></span>
+    <span class="obj obj-dot" aria-hidden="true" style="left: 6%; top: 420px" data-speed="-0.3"></span>
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">SWEETS</h2>
+        <span class="bubble" data-speed="-0.12" data-rotate="0.006">おすすめスイーツ</span>
+      </div>
+      <div class="sweets-grid" id="sweetsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Q&A -->
+  <section class="sec" id="qa" style="padding-top: 40px">
+    <div class="wrap qa-grid">
+      <div>
+        <div class="sec-head">
+          <h2 class="sec-title">Q&amp;A</h2>
+          <span class="bubble" data-speed="-0.12">深掘り</span>
+        </div>
+      </div>
+      <div class="qa-list" id="qaList"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="follow">
+  <div class="wrap">
+    <div class="follow">
+      <div>
+        <div class="sec-head">
+          <h2 class="sec-title">FOLLOW</h2>
+          <span class="bubble" data-speed="-0.12">SNS</span>
+        </div>
+        <p style="margin: 32px 0 0; font-size: 14px">感想やおすすめ、気軽に送ってもらえると嬉しいです。</p>
+        <div class="sns" id="sns"></div>
+      </div>
+      <div class="circle">
+        <svg viewBox="0 0 300 300" role="img" aria-label="SEE YOU AGAIN" data-rotate="0.12"><defs><path id="c" d="M150 150m-118 0a118 118 0 1 1 236 0a118 118 0 1 1 -236 0"/></defs><text font-family="Chakra Petch, sans-serif" font-weight="700" font-size="22" letter-spacing="3"><textPath href="#c">SEE YOU AGAIN ● THANK YOU FOR VISITING ●</textPath></text></svg>
+        <span class="circle-dot" aria-hidden="true" data-speed="-0.1"></span>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="foot-name" data-site-name>[YOUR NAME]</p>
+      <p class="foot-copy">© <span data-year></span> <span data-site-name>[YOUR NAME]</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/common.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>
