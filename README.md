@@ -22,7 +22,7 @@
    - Permissions → Repository permissions → **Contents: Read and write**
    - 有効期限は必要な長さに設定してください。期限が切れたら作り直して接続し直します。
 2. `https://<ユーザー名>.github.io/<リポジトリ名>/admin/` を開きます
-3. リポジトリ名（例：`your-name/profile-site`）・ブランチ（`main`）・トークンを入れて「接続する」
+3. リポジトリ名（例：`BC2-NY/oda-profile-site`）・ブランチ（`main`）・トークンを入れて「接続する」
 4. 編集して「保存して公開」（⌘S / Ctrl+S でも保存できます）。1〜2分でサイトに反映されます
 
 - トークンはそのブラウザの localStorage にだけ保存されます。共用のパソコンでは使い終わったら「接続を解除」してください。
